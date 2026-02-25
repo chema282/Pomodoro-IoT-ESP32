@@ -4,7 +4,9 @@ Un temporizador Pomodoro físico diseñado desde cero para mejorar la productivi
 
 ## Características
 -Temporizador visual personalizable para técnica Pomodoro 
+
 -IoT Data Logging: Conexión WiFi para enviar automáticamente el registro de cada sesión completada a una base de datos en Google Sheets.
+
 -Interfaz gráfica intuitiva.
 
 ## Hardware Utilizado

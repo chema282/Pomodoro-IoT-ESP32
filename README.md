@@ -1,6 +1,6 @@
 ## *IoT Pomodoro Timer*
 
-Un temporizador Pomodoro físico diseñado desde cero para mejorar la productividad, con registro automático de sesiones en la nube. Creado como proyecto personal aplicando conocimientos del Grado en Ingeniería electroónica, robótica y mecatrónica (GIERM).
+Un temporizador Pomodoro físico diseñado desde cero para mejorar la productividad, con registro automático de sesiones en la nube. Creado como proyecto personal aplicando conocimientos del Grado en Ingeniería electrónica, robótica y mecatrónica (GIERM).
 
 ## Características
 -Temporizador visual personalizable para técnica Pomodoro 

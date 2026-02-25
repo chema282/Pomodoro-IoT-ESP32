@@ -26,3 +26,5 @@ Si es la primera vez que se usa una pantalla táctil TFT LCD ESP32 (o conocida c
 Nerd tutorials: https://randomnerdtutorials.com/lvgl-cheap-yellow-display-esp32-2432s028r/
 
 Esto es debido a que el programa funciona según el archivo User_Setup.h del tutorial, si se usa otro no funcionaría.
+
+Para incluir la interfaz del pomodoro, se deben añadir a la misma carperta donde se encuentre el archivo .ino

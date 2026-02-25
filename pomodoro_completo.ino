@@ -6,9 +6,9 @@
 #include <HTTPClient.h>
 #include <WiFiClientSecure.h>
 
-const char* ssid = "DIGIFIBRA-4Q4S"; //El nombre de mi wifi
-const char* password = "HketeK2ERbyy"; //Contraseña
-String GOOGLE_SCRIPT_ID = "AKfycbw5HJE_WbNZHqD__1VR77-Qn2m9y0BBSf968ECcyL7NskduWce4a25oqCEM3PzUreRk"; //El Id que nos da la hoja de cálculo
+const char* ssid = ""; //El nombre de mi wifi
+const char* password = ""; //Contraseña
+String GOOGLE_SCRIPT_ID = ""; //El Id que nos da la hoja de cálculo
 
 // ---------------------------------------------------------
 // OJO, CONFIGURACIÓN DEL TÁCTIL, PUEDE CAMBIAR SEGÚN EL MODELO

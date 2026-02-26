@@ -30,3 +30,5 @@ Nerd tutorials: https://randomnerdtutorials.com/lvgl-cheap-yellow-display-esp32-
 Esto es debido a que el programa funciona según el archivo User_Setup.h del tutorial, si se usa otro no funcionaría.
 
 Para incluir la interfaz del pomodoro, se deben añadir a la misma carperta donde se encuentre el archivo .ino
+
+Para hacer que los datos del microprocesador se guarden en la hoja de cálculo, es necesario usar el AppScript de la propia hoja (se proporciona). Para ello, se abre la Hoja de Cálculo-> Extensiones -> AppScript y se pega el contenido. Se puede modificar para que haga lo que se desea con los datos

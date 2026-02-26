@@ -26,9 +26,8 @@ Un temporizador Pomodoro físico diseñado desde cero para mejorar la productivi
 ## Aclaración IMPORTANTE❗❗
 Si es la primera vez que se usa una pantalla táctil TFT LCD ESP32 (o conocida como Cheap Yellow Display Board) se recomienda seguir el tutorial (y en definitiva, todos los tutoriales de la pantalla) hechos por Random
 Nerd tutorials: https://randomnerdtutorials.com/lvgl-cheap-yellow-display-esp32-2432s028r/
-
 Esto es debido a que el programa funciona según el archivo User_Setup.h del tutorial, si se usa otro no funcionaría.
 
-Para incluir la interfaz del pomodoro, se deben añadir a la misma carperta donde se encuentre el archivo .ino
+Para incluir la interfaz del pomodoro, se deben añadir a la misma carpeta donde se encuentre el archivo .ino (ya se encuentra incluido)
 
-Para hacer que los datos del microprocesador se guarden en la hoja de cálculo, es necesario usar el AppScript de la propia hoja (se proporciona). Para ello, se abre la Hoja de Cálculo-> Extensiones -> AppScript y se pega el contenido. Se puede modificar para que haga lo que se desea con los datos
+Para hacer que los datos del microprocesador se guarden en la hoja de cálculo, es necesario usar el AppScript de la propia hoja (se proporciona). Para ello, se abre la Hoja de Cálculo-> Extensiones -> AppScript y se pega el contenido. Se puede modificar para que haga lo que se desea con los datos.

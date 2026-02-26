@@ -1,0 +1,16 @@
+function doGet(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+
+  //Cogemos los valores que nos da el programa
+  var asignatura = e.parameter.asignatura;
+  var tiempo = e.parameter.tiempo; 
+  
+  //Los minutos entre 60 antes de guardarlos porque quiero tenerlos en una columna en horas
+  var horas = tiempo / 60; 
+  
+  // Ahora le decimos que pegue 4 columnas 
+  // Fecha | Asignatura | Minutos | Horas
+  sheet.appendRow([new Date(), asignatura, tiempo, horas]);
+  
+  return ContentService.createTextOutput("Datos guardados correctamente");
+}
